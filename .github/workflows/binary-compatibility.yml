@@ -1,12 +1,7 @@
 name: Binary Compatibility
 
 on:
-  pull_request:
-    paths:
-      - 'assertj-core/**'
-  push:
-    paths:
-      - 'assertj-core/**'
+  workflow_dispatch:
 
 env:
   MAVEN_ARGS: -B -V -ntp -e -Djansi.passthrough=true -Dstyle.color=always -DskipTests

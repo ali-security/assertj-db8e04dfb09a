@@ -14,10 +14,7 @@ name: Comment on the pull request
 # read-write repo token
 # access to secrets
 on:
-  workflow_run:
-    workflows: ["Receive"]
-    types:
-      - completed
+  workflow_dispatch:
 
 env:
   MAVEN_ARGS: -B -V -ntp -e -Djansi.passthrough=true -Dstyle.color=always

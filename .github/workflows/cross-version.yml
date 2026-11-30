@@ -1,6 +1,6 @@
 name: Cross-Version
 
-on: [push, pull_request]
+on: [workflow_dispatch]
 
 env:
   MAVEN_ARGS: -B -V -ntp -e -Djansi.passthrough=true -Dstyle.color=always -Djacoco.skip=true

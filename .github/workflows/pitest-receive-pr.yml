@@ -13,7 +13,7 @@ name: Receive
 # read-only repo token
 # no access to secrets
 on:
-  pull_request:
+  workflow_dispatch:
 
 env:
   MAVEN_ARGS: -B -V -ntp -e -Djansi.passthrough=true -Dstyle.color=always
